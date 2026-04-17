@@ -26,7 +26,7 @@ def analyze_video_for_clips(video_path: str, api_key: str, num_clips: int = 3, c
     Returns a list of clip dicts: [{start, end, title, score, hook}, ...]
     """
     genai.configure(api_key=api_key)
-    model = genai.GenerativeModel("gemini-1.5-pro-latest")
+    model = genai.GenerativeModel("gemini-2.0-flash")
 
     # Upload the video file to Gemini Files API
     print("Uploading video to Gemini...")
